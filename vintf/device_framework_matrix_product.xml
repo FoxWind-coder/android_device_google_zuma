@@ -8,6 +8,14 @@
     <hal format="aidl">
         <name>android.hardware.boot</name>
     </hal>
+    <hal format="aidl" optional="true">
+        <name>android.hardware.powersense</name>
+        <version>1</version>
+        <interface>
+            <name>IPowerSense</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
     <hal format="aidl">
         <name>android.hardware.graphics.composer3</name>
         <version>2</version>
